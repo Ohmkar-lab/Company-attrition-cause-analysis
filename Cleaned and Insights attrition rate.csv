@@ -1,0 +1,29 @@
+,Employee_ID,Age,Gender,Department,Job_Role,Monthly_Salary,Work_Hours_Per_Week,Performance_Score,Years_At_Company,Attrition
+0,E001,25,Male,Sales,Sales Executive,35000,55,3,2,Yes
+1,E002,34,Female,Hr,HR Executive,42000,40,4,4,No
+2,E003,45,Male,It,Developer,80000,60,5,10,No
+3,E004,29,Female,Sales,Sales Executive,30000,50,2,1,Yes
+4,E005,38,Male,Finance,Accountant,53518,45,3,6,No
+5,E006,26,Male,It,Developer,28000,65,2,1,Yes
+6,E007,34,Female,Hr,HR Executive,39000,38,4,3,No
+7,E008,50,Male,Management,Manager,120000,55,5,20,No
+8,E009,34,Male,Sales,Sales Executive,32000,48,3,5,Yes
+9,E010,41,Female,Finance,Accountant,70000,42,4,8,No
+11,E012,31,Male,It,Developer,65000,40,3,4,No
+12,E013,34,Male,Sales,Sales Executive,29000,58,2,1,Yes
+13,E014,36,Female,Hr,HR Executive,41000,37,4,7,No
+14,E015,27,Male,It,Developer,26000,70,1,1,Yes
+15,E016,44,Female,Management,Manager,110000,50,5,15,No
+16,E017,39,Male,Finance,Accountant,72000,45,4,9,No
+17,E018,24,Female,Sales,Sales Executive,25000,60,1,0,Yes
+18,E019,33,Male,It,Developer,68000,50,4,6,No
+19,E020,46,Female,Hr,HR Executive,43000,39,3,11,No
+20,E021,29,Male,Sales,Sales Executive,30500,51,2,2,Yes
+21,E022,52,Male,Management,Manager,125000,48,5,22,No
+22,E023,35,Female,Finance,Accountant,71000,44,4,8,No
+23,E024,26,Female,It,Developer,27000,65,2,1,Yes
+24,E025,40,Male,Sales,Sales Executive,36000,47,3,12,No
+26,E027,28,Male,Sales,Sales Executive,29500,59,2,2,Yes
+27,E028,47,Male,Finance,Accountant,78000,43,4,14,No
+28,E029,34,Female,It,Developer,69000,39,5,7,No
+29,E030,23,Female,Sales,Sales Executive,24000,62,1,0,Yes
